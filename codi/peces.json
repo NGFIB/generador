@@ -1,0 +1,448 @@
+{
+ "_nota": "Textos de cada peça. {} = valors per defecte de la plantilla (motor.js). Les plantilles que no surten aquí es generen una vegada amb els valors d'exemple.",
+ "capcalera": {
+  "normes": {
+   "titol": "NORMES",
+   "sub": "Llegeix-les abans de participar",
+   "icona": "scroll-text"
+  },
+  "informacio": {
+   "titol": "INFORMACIÓ",
+   "sub": "Qui som i per on començar",
+   "icona": "info"
+  },
+  "rols": {
+   "titol": "ROLS",
+   "sub": "Tria els teus jocs",
+   "icona": "gamepad-2"
+  },
+  "posicions": {
+   "titol": "POSICIONS",
+   "sub": "Quin és el teu rol a la grieta?",
+   "icona": "swords"
+  },
+  "anuncis": {
+   "titol": "ANUNCIS",
+   "sub": "Novetats i convocatòries",
+   "icona": "megaphone"
+  },
+  "upc-league": {
+   "titol": "UPC LEAGUE",
+   "sub": "La lliga oberta de LoL de la UPC",
+   "icona": "trophy"
+  },
+  "tornejos": {
+   "titol": "TORNEJOS",
+   "sub": "Inscripcions i resultats",
+   "icona": "medal"
+  },
+  "calendari": {
+   "titol": "CALENDARI",
+   "sub": "Partits i esdeveniments",
+   "icona": "calendar-days"
+  },
+  "resultats": {
+   "titol": "RESULTATS",
+   "sub": "Els marcadors de cada jornada",
+   "icona": "target"
+  },
+  "classificacio": {
+   "titol": "CLASSIFICACIÓ",
+   "sub": "Com va la lliga",
+   "icona": "list-ordered"
+  },
+  "busco-equip": {
+   "titol": "BUSCO EQUIP",
+   "sub": "Troba gent per jugar",
+   "icona": "search"
+  },
+  "equips": {
+   "titol": "EQUIPS",
+   "sub": "Qui juga a NG-FIB",
+   "icona": "users"
+  },
+  "streaming": {
+   "titol": "STREAMING",
+   "sub": "Directes i retransmissions",
+   "icona": "radio"
+  },
+  "suport": {
+   "titol": "SUPORT",
+   "sub": "Dubtes, inscripcions i reports",
+   "icona": "ticket"
+  },
+  "benvinguda": {
+   "titol": "BENVINGUDA",
+   "sub": "Presenta’t i tria els teus rols",
+   "icona": "heart"
+  },
+  "general": {
+   "titol": "GENERAL",
+   "sub": "Per parlar de tot una mica",
+   "icona": "coffee"
+  },
+  "memes": {
+   "titol": "MEMES",
+   "sub": "Dins de les normes, tot s’hi val",
+   "icona": "sparkles"
+  },
+  "clips-i-highlights": {
+   "titol": "CLIPS I HIGHLIGHTS",
+   "sub": "Les teves millors jugades",
+   "icona": "video"
+  },
+  "musica": {
+   "titol": "MÚSICA",
+   "sub": "Comparteix temes i posa’n als bots",
+   "icona": "music"
+  },
+  "comandes-bots": {
+   "titol": "COMANDES",
+   "sub": "Fes servir els bots aquí",
+   "icona": "zap"
+  },
+  "tiktok": {
+   "titol": "TIKTOK",
+   "sub": "@ng.fib.esports",
+   "icona": "tv"
+  },
+  "valorant": {
+   "titol": "VALORANT",
+   "sub": "Partides, dubtes i gent per jugar",
+   "icona": "crosshair"
+  },
+  "league-of-legends": {
+   "titol": "LOL",
+   "sub": "Partides, dubtes i gent per jugar",
+   "icona": "swords"
+  },
+  "counter-strike": {
+   "titol": "COUNTER-STRIKE 2",
+   "sub": "Partides, dubtes i gent per jugar",
+   "icona": "bomb"
+  },
+  "rocket-league": {
+   "titol": "ROCKET LEAGUE",
+   "sub": "Partides, dubtes i gent per jugar",
+   "icona": "rocket"
+  },
+  "minecraft": {
+   "titol": "MINECRAFT",
+   "sub": "Mons, construccions i gent per jugar",
+   "icona": "pickaxe"
+  },
+  "competitiu": {
+   "titol": "COMPETITIU",
+   "sub": "Entrenaments i convocatòries",
+   "icona": "shield"
+  }
+ },
+ "esdeveniment": {
+  "nit-de-jocs": {
+   "titol": "NIT DE JOCS",
+   "sub": "Partides obertes a tothom",
+   "data": "",
+   "hora": "",
+   "lloc": ""
+  },
+  "upc-league": {
+   "titol": "UPC LEAGUE",
+   "sub": "Jornada de lliga",
+   "data": "",
+   "hora": "",
+   "lloc": ""
+  },
+  "torneig-intern": {
+   "titol": "TORNEIG INTERN",
+   "sub": "Apunta’t sol o amb equip",
+   "data": "",
+   "hora": "",
+   "lloc": ""
+  },
+  "watch-party": {
+   "titol": "WATCH PARTY",
+   "sub": "Mirem la partida junts",
+   "data": "",
+   "hora": "",
+   "lloc": ""
+  },
+  "entrenament": {
+   "titol": "ENTRENAMENT",
+   "sub": "Sessió d’equip",
+   "data": "",
+   "hora": "",
+   "lloc": ""
+  },
+  "nit-valorant": {
+   "titol": "NIT DE VALORANT",
+   "sub": "Partides internes 5v5",
+   "data": "",
+   "hora": "",
+   "lloc": ""
+  },
+  "nit-cs2": {
+   "titol": "NIT DE CS2",
+   "sub": "Partides internes 5v5",
+   "data": "",
+   "hora": "",
+   "lloc": ""
+  },
+  "nit-rocket-league": {
+   "titol": "NIT DE ROCKET LEAGUE",
+   "sub": "Partides internes",
+   "data": "",
+   "hora": "",
+   "lloc": ""
+  },
+  "nit-lol": {
+   "titol": "NIT DE LOL",
+   "sub": "Partides internes 5v5",
+   "data": "",
+   "hora": "",
+   "lloc": ""
+  }
+ },
+ "portada": {
+  "jugada-setmana": {
+   "titol": "JUGADA DE LA SETMANA",
+   "sub": "League of Legends",
+   "num": ""
+  },
+  "resum-jornada": {
+   "titol": "RESUM DE LA JORNADA",
+   "sub": "UPC League",
+   "num": "J1"
+  },
+  "coneix-equip": {
+   "titol": "CONEIX L’EQUIP",
+   "sub": "NG-FIB",
+   "num": ""
+  }
+ },
+ "destacat": {
+  "tornejos": {
+   "icona": "trophy"
+  },
+  "equip": {
+   "icona": "users"
+  },
+  "calendari": {
+   "icona": "calendar-days"
+  },
+  "anuncis": {
+   "icona": "megaphone"
+  },
+  "jocs": {
+   "icona": "gamepad-2"
+  },
+  "info": {
+   "icona": "info"
+  },
+  "ng-fib": {
+   "icona": "logo"
+  }
+ },
+ "adhesiu": {
+  "som-hi": {
+   "titol": "SOM-HI!",
+   "icona": "flame"
+  },
+  "gg": {
+   "titol": "GG",
+   "icona": "thumbs-up"
+  },
+  "mvp": {
+   "titol": "MVP",
+   "icona": "crown"
+  },
+  "brutal": {
+   "titol": "BRUTAL",
+   "icona": "zap"
+  },
+  "a-jugar": {
+   "titol": "A JUGAR",
+   "icona": "gamepad-2"
+  },
+  "f": {
+   "titol": "F",
+   "icona": "skull"
+  }
+ },
+ "emoji": {
+  "ng_logo": {
+   "titol": "",
+   "icona": "logo"
+  },
+  "ng_gg": {
+   "titol": "GG",
+   "icona": ""
+  },
+  "ng_wp": {
+   "titol": "WP",
+   "icona": ""
+  },
+  "ng_gl": {
+   "titol": "GL",
+   "icona": ""
+  },
+  "ng_mvp": {
+   "titol": "MVP",
+   "icona": ""
+  },
+  "ng_ace": {
+   "titol": "ACE",
+   "icona": ""
+  },
+  "ng_w": {
+   "titol": "W",
+   "icona": ""
+  },
+  "ng_l": {
+   "titol": "L",
+   "icona": ""
+  },
+  "ng_f": {
+   "titol": "F",
+   "icona": ""
+  },
+  "ng_mesu": {
+   "titol": "+1",
+   "icona": ""
+  },
+  "ng_trofeu": {
+   "titol": "",
+   "icona": "trophy"
+  },
+  "ng_medalla": {
+   "titol": "",
+   "icona": "medal"
+  },
+  "ng_corona": {
+   "titol": "",
+   "icona": "crown"
+  },
+  "ng_foc": {
+   "titol": "",
+   "icona": "flame"
+  },
+  "ng_cor": {
+   "titol": "",
+   "icona": "heart"
+  },
+  "ng_llamp": {
+   "titol": "",
+   "icona": "zap"
+  },
+  "ng_estrella": {
+   "titol": "",
+   "icona": "star"
+  },
+  "ng_calavera": {
+   "titol": "",
+   "icona": "skull"
+  },
+  "ng_cafe": {
+   "titol": "",
+   "icona": "coffee"
+  },
+  "ng_si": {
+   "titol": "",
+   "icona": "check"
+  },
+  "ng_no": {
+   "titol": "",
+   "icona": "x"
+  },
+  "ng_directe": {
+   "titol": "",
+   "icona": "radio"
+  },
+  "ng_anunci": {
+   "titol": "",
+   "icona": "megaphone"
+  },
+  "ng_calendari": {
+   "titol": "",
+   "icona": "calendar-days"
+  },
+  "ng_info": {
+   "titol": "",
+   "icona": "info"
+  },
+  "ng_entrada": {
+   "titol": "",
+   "icona": "ticket"
+  },
+  "ng_mando": {
+   "titol": "",
+   "icona": "gamepad-2"
+  },
+  "ng_espases": {
+   "titol": "",
+   "icona": "swords"
+  },
+  "ng_mira": {
+   "titol": "",
+   "icona": "crosshair"
+  },
+  "ng_bomba": {
+   "titol": "",
+   "icona": "bomb"
+  },
+  "ng_coet": {
+   "titol": "",
+   "icona": "rocket"
+  },
+  "ng_escacs": {
+   "titol": "",
+   "icona": "chess-pawn"
+  },
+  "ng_pic": {
+   "titol": "",
+   "icona": "pickaxe"
+  }
+ },
+ "anunci": {
+  "upc-league": {},
+  "nit-de-jocs": {
+   "etiqueta": "VINE A JUGAR",
+   "titol": "NIT DE JOCS",
+   "text": "Partides obertes a tothom. Tots els nivells són benvinguts.",
+   "dades": "Quan | Per confirmar\nOn | Discord · Training",
+   "crida": "Apunta’t a l’esdeveniment",
+   "avis": ""
+  },
+  "torneig-intern": {
+   "etiqueta": "TORNEIG",
+   "titol": "TORNEIG INTERN",
+   "text": "Apunta’t sol o amb equip. Tots els nivells són benvinguts.",
+   "dades": "Quan | Per confirmar\nOn | Discord · Training",
+   "crida": "Inscripcions al canal d’anuncis",
+   "avis": ""
+  },
+  "watch-party": {
+   "etiqueta": "VINE A MIRAR-HO",
+   "titol": "WATCH PARTY",
+   "text": "Mirem la partida junts, amb veu i comentaris.",
+   "dades": "Quan | Per confirmar\nOn | Discord · WatchParty",
+   "crida": "Apunta’t a l’esdeveniment",
+   "avis": ""
+  },
+  "entrenament": {
+   "etiqueta": "EQUIP",
+   "titol": "ENTRENAMENT",
+   "text": "Sessió d’equip per preparar els propers partits.",
+   "dades": "Quan | Per confirmar\nOn | Discord · Training",
+   "crida": "Confirma si hi seràs",
+   "avis": ""
+  },
+  "busquem-jugadors": {
+   "etiqueta": "UNEIX-TE",
+   "titol": "BUSQUEM JUGADORS",
+   "text": "Vols competir amb NG-FIB? Digue’ns a què jugues i en quina posició.",
+   "dades": "Jocs | LoL, Valorant, CS2 i Rocket League\nRequisit | Estudiar a la UPC",
+   "crida": "Escriu-nos al Discord",
+   "avis": ""
+  }
+ }
+}

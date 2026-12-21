@@ -1,0 +1,81 @@
+<!DOCTYPE html>
+<html lang="ca"><head><meta charset="utf-8"><title>Generador visual NG-FIB</title>
+<meta name="description" content="Eina per crear les imatges de NG-FIB eSports. Tries una plantilla (enfrontament, resultat, classificació, anunci, MVP, capçalera de canal, emoji), un estil (el neó, blau i lila, surt per defecte) i la mida, escrius els textos i descarregues el PNG. Pàgina fosca amb la peça en gran i els controls al costat. Generador de cartells, plantilles d'esports.">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<style>
+__FONTS__
+:root{color-scheme:dark;--bg:#0b0c11;--p:#151821;--l:#2b303e;--ink:#fff;--sub:#b3b9c9;--a:#3d6bff}
+*{box-sizing:border-box;min-width:0}html,body{margin:0;background:var(--bg)}
+body{color:var(--ink);font:16px/1.5 NGInter,Inter,system-ui,sans-serif;overflow-x:clip}
+button,input,select,textarea{font:inherit;color:inherit}
+:focus-visible{outline:3px solid #9db5ff;outline-offset:2px}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+</style></head><body>
+<style>
+header{display:flex;align-items:center;gap:14px;padding:16px max(16px,3vw);border-bottom:1px solid var(--l)}
+header svg{height:40px;width:auto;flex:none}h1{font:400 clamp(18px,2.4vw,26px)/1.1 NGMichroma,sans-serif;margin:0}
+main{display:grid;grid-template-columns:minmax(300px,380px) minmax(0,1fr);gap:28px;padding:22px max(16px,3vw) 40px;align-items:start}
+.view{position:sticky;top:16px;display:grid;gap:16px}
+#peca{display:grid;place-items:center;background:#1c1f29;padding:clamp(10px,2vw,24px);min-height:260px}
+#peca.clar{background:repeating-conic-gradient(#2a2d36 0 25%,#1c1f29 0 50%) 0/28px 28px}
+#peca svg{display:block;max-width:100%;max-height:min(64vh,760px);width:auto;height:auto}
+.estils{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:10px}
+.estils button{background:none;border:2px solid transparent;padding:4px;cursor:pointer;display:grid;gap:6px;justify-items:center;font-size:14px;color:var(--sub)}
+.estils button[aria-pressed=true]{border-color:var(--a);color:#fff}.estils svg{display:block;max-width:100%;height:auto;max-height:110px;width:auto}
+.bar{display:flex;flex-wrap:wrap;gap:10px;align-items:center}
+.b{min-height:44px;padding:0 18px;border:1px solid var(--l);background:var(--p);cursor:pointer;font-weight:600}
+.b:hover{border-color:#5f6780}.b[aria-pressed=true]{border-color:var(--a);background:#1c2c66}
+.b.go{background:var(--a);border-color:var(--a)}.b.go:hover{background:#5a81ff}.b:disabled{opacity:.5;cursor:default}
+#msg{color:var(--sub);font-size:15px}
+form{display:grid;gap:14px}label{display:grid;gap:5px;font-size:15px;color:var(--sub)}
+input,select,textarea{width:100%;min-height:44px;background:var(--p);border:1px solid var(--l);padding:9px 12px;color:#fff;font-size:16px;border-radius:0}
+textarea{min-height:150px;resize:vertical;line-height:1.45}input[type=file]{font-size:14px;padding:9px}
+small{color:var(--sub);font-size:14px}
+@media(max-width:820px){main{grid-template-columns:minmax(0,1fr)}.view{position:static;order:-1}.estils{overflow-x:auto;grid-template-columns:repeat(5,104px)}#peca svg{max-height:58vh}}
+</style>
+<header><svg viewBox="117 88 1601 1869" fill="#fff" aria-hidden="true"><path d="__LOGO__"/></svg><h1>Generador visual</h1></header>
+<main>
+<form id="f" onsubmit="return false"><label for="tpl">Plantilla<select id="tpl"></select></label><div id="camps" style="display:grid;gap:14px"></div>
+<div class="bar"><button class="b" type="button" id="reset">Torna a l’exemple</button></div><small>Els noms, dates i marcadors que surten d’entrada són d’exemple. Les fotos no surten del teu navegador.</small></form>
+<section class="view" aria-label="Previsualització"><div id="peca"></div>
+<div class="estils" id="estils" role="group" aria-label="Estil"></div>
+<div class="bar"><span id="mides" class="bar" role="group" aria-label="Mida"></span><button class="b go" type="button" id="baixa">Descarrega el PNG</button><span id="msg" role="status"></span></div></section>
+</main>
+<script>
+__MOTOR__
+</script>
+<script>
+{
+const CSS=`__FONTS__`;
+NG.setIcons(__ICONS__);
+const $=i=>document.getElementById(i),{TH,TP}=NG;
+const GR={discord:'Discord',comunicacio:'Comunicació',partits:'Partits','upc-league':'UPC League',xarxes:'Instagram i TikTok',fons:'Fons',adhesius:'Discord',emojis:'Discord'};
+const NM={'':'',discord:'Discord',post:'Publicació',historia:'Història','invitacio':'Invitació','banner-servidor':'Bàner'};
+const NI={swords:'Espases',crosshair:'Mira',bomb:'Bomba',rocket:'Coet','chess-pawn':'Peó',pickaxe:'Pic',trophy:'Trofeu',medal:'Medalla',megaphone:'Megàfon','calendar-days':'Calendari',clock:'Rellotge','map-pin':'Lloc','scroll-text':'Normes',info:'Informació',tags:'Etiquetes',users:'Equip','user-plus':'Nou membre',search:'Cerca','list-ordered':'Llista',video:'Vídeo',radio:'Directe',tv:'Pantalla',eye:'Ull',lock:'Cadenat',shield:'Escut','gamepad-2':'Comandament',headphones:'Auriculars',mic:'Micro',heart:'Cor',flame:'Foc',zap:'Llamp',target:'Diana',star:'Estrella',crown:'Corona',check:'Sí',x:'No',ticket:'Entrada','circle-help':'Dubte','thumbs-up':'Polze amunt',skull:'Calavera',coffee:'Cafè',sparkles:'Espurnes','book-open':'Llibre',music:'Música',image:'Imatge',logo:'Logo NG'};
+let S={tpl:'enfrontament',th:'neo',mida:0,d:{},v:2};
+try{const g=JSON.parse(localStorage.getItem('ngfib-gen')||'null');if(g&&TP[g.tpl]&&TH[g.th])S={...S,...g,th:g.v===2?g.th:'neo',v:2}}catch(e){}
+const IMG={};
+const desa=()=>{try{localStorage.setItem('ngfib-gen',JSON.stringify(S))}catch(e){}};
+const e=s=>String(s).replace(/[&<>"]/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]));
+const uniq=(s,k)=>s.replace(/id="(\w+)"/g,`id="$1_${k}"`).replace(/url\(#(\w+)\)/g,`url(#$1_${k})`);
+const dades=()=>({...(S.d[S.tpl]||{}),...(IMG[S.tpl]||{})});
+const mida=()=>TP[S.tpl].mides[Math.min(S.mida,TP[S.tpl].mides.length-1)];
+let tt;
+const pinta=()=>{const[W,H]=mida();$('peca').innerHTML=uniq(NG.render(S.tpl,S.th,W,H,dades()),'m');$('peca').className=TP[S.tpl].clar?'clar':'';clearTimeout(tt);tt=setTimeout(()=>{$('estils').querySelectorAll('button').forEach(b=>{b.firstChild.innerHTML=uniq(NG.render(S.tpl,b.dataset.t,W,H,dades()),b.dataset.t)})},140);desa()};
+const botons=()=>{$('estils').innerHTML=Object.values(TH).map(t=>`<button type="button" data-t="${t.id}" aria-pressed="${t.id===S.th}"><span></span>${t.nom}</button>`).join('');$('mides').innerHTML=TP[S.tpl].mides.length<2?'':TP[S.tpl].mides.map((m,i)=>`<button class="b" type="button" data-m="${i}" aria-pressed="${i===S.mida}">${NM[m[2]]||m[2]} ${m[0]}×${m[1]}</button>`).join('')};
+const camps=()=>{const d=dades();$('camps').innerHTML=TP[S.tpl].camps.map(([k,n,v,t])=>{const id='c-'+k,val=d[k]??v;return `<label for="${id}">${e(n)}${t==='area'?`<textarea id="${id}" data-k="${k}">${e(val)}</textarea>`:t==='icona'?`<select id="${id}" data-k="${k}"><option value="">Cap</option>${['logo',...Object.keys(NG.icons())].map(i=>`<option value="${i}"${i===val?' selected':''}>${NI[i]||i}</option>`).join('')}</select>`:t==='img'?`<input id="${id}" data-k="${k}" type="file" accept="image/*">`:`<input id="${id}" data-k="${k}" value="${e(val)}" autocomplete="off">`}</label>`}).join('')||'<small>Aquesta plantilla no porta text.</small>'};
+const tot=()=>{$('tpl').value=S.tpl;camps();botons();pinta()};
+const G={};for(const[k,v]of Object.entries(TP))(G[GR[v.grup]]??=[]).push(`<option value="${k}">${e(v.nom)}</option>`);
+$('tpl').innerHTML=Object.entries(G).map(([g,o])=>`<optgroup label="${g}">${o.join('')}</optgroup>`).join('');
+$('tpl').addEventListener('change',()=>{S.tpl=$('tpl').value;S.mida=0;tot()});
+$('camps').addEventListener('input',ev=>{const x=ev.target,k=x.dataset.k;if(!k)return;if(x.type==='file'){const fl=x.files[0];if(!fl){delete IMG[S.tpl]?.[k];return pinta()}const r=new FileReader();r.onload=()=>{(IMG[S.tpl]??={})[k]=r.result;pinta()};r.readAsDataURL(fl);return}(S.d[S.tpl]??={})[k]=x.value;pinta()});
+$('estils').addEventListener('click',ev=>{const b=ev.target.closest('button');if(b){S.th=b.dataset.t;botons();pinta()}});
+$('mides').addEventListener('click',ev=>{const b=ev.target.closest('button');if(b){S.mida=+b.dataset.m;botons();pinta()}});
+$('reset').addEventListener('click',()=>{delete S.d[S.tpl];delete IMG[S.tpl];tot()});
+const png=async()=>{const[W,H]=mida(),u=URL.createObjectURL(new Blob([NG.render(S.tpl,S.th,W,H,dades(),CSS)],{type:'image/svg+xml'}));try{const i=new Image();i.src=u;await i.decode();await new Promise(r=>setTimeout(r,120));const c=document.createElement('canvas');c.width=W;c.height=H;const x=c.getContext('2d');x.drawImage(i,0,0,W,H);await new Promise(r=>setTimeout(r,60));x.clearRect(0,0,W,H);x.drawImage(i,0,0,W,H);return await new Promise((r,j)=>c.toBlob(b=>b?r(b):j(new Error('buit')),'image/png'))}finally{URL.revokeObjectURL(u)}};
+window.NGpng=png;
+$('baixa').addEventListener('click',async()=>{const m=$('msg'),n=`ngfib_${S.tpl}_${S.th}${mida()[2]?'_'+mida()[2]:''}.png`;m.textContent='Preparant la imatge…';try{const b=await png();const a=document.createElement('a');a.href=URL.createObjectURL(b);a.download=n;a.click();setTimeout(()=>URL.revokeObjectURL(a.href),2000);m.textContent='Imatge desada a Baixades.'}catch(er){m.textContent='No s’ha pogut desar. Torna-ho a provar.'}});
+const arrenca=()=>{Promise.all([document.fonts.load('40px NGMichroma'),document.fonts.load('800 40px NGInter'),document.fonts.load('500 40px NGInter')]).then(tot,tot)};
+arrenca();
+}
+</script></body></html>
