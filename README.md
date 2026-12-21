@@ -16,7 +16,7 @@ També funciona sense connexió: baixa `index.html` i obre'l amb el navegador. E
 | `codi/generador_plantilla.html` | La pàgina: formulari i previsualització |
 | `codi/munta_generador.py` | Refà `index.html` |
 | `codi/genera.py` | Genera el kit complet d'imatges i comprova si alguna ha canviat |
-| `logo/` | Logo en vectorial |
+| `logo/` | Logo en vectorial i imatge de perfil (`ngfib-avatar.png`) |
 
 ## Fer un canvi
 
