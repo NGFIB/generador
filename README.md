@@ -17,6 +17,7 @@ També funciona sense connexió: baixa `index.html` i obre'l amb el navegador. E
 | `codi/munta_generador.py` | Refà `index.html` |
 | `codi/genera.py` | Genera el kit complet d'imatges i comprova si alguna ha canviat |
 | `logo/` | Logo en vectorial i imatge de perfil (`ngfib-avatar.png`) |
+| `imatges/` | Imatges que fan servir altres serveis per URL. **No es mouen ni es reanomenen**: Koya carrega `benvinguda-koya.png` des d'aquí |
 
 ## Fer un canvi
 
